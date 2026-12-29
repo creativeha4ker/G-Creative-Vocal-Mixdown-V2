@@ -1,6 +1,8 @@
 #pragma once
 #include <JuceHeader.h>
+#include <array>
 #include <memory>
+#include <utility>
 #include <vector>
 #include "PluginProcessor.h"
 class GCreativeVocalMixdownAudioProcessorEditor : public juce::AudioProcessorEditor {
